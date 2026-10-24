@@ -4,10 +4,9 @@ Prism365 grows in the order that gives the most visibility for the least new per
 
 ## Now
 
-1. Finish the review fixes for the change feed, trends and schedules, setup, and handoffs, then merge them.
-2. Finish the usage report reader and the Account activity audit.
-3. Build the This week page on top of the change feed and trends.
-4. Re-record the demo with every new screen and publish it.
+1. Merge the This week page and the re-recorded demo.
+2. Run the newer audits on a live tenant once the batched consent is granted, and adjust to what Microsoft actually returns.
+3. Connect the action tool: it reads a handoff, acts, and sends back a receipt.
 
 ## Next
 
