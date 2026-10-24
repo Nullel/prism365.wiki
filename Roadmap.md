@@ -4,13 +4,12 @@ Prism365 grows in the order that gives the most visibility for the least new per
 
 ## Now
 
-1. Merge the This week page and the re-recorded demo.
-2. Run the newer audits on a live tenant once the batched consent is granted, and adjust to what Microsoft actually returns.
-3. Connect the action tool: it reads a handoff, acts, and sends back a receipt.
+1. Run the newer audits and alerts on a live tenant once the batched consent is granted, and adjust to what Microsoft actually returns.
+2. Connect the action tool: it reads a handoff, acts, and sends back a receipt.
 
 ## Next
 
-- One consent request for the optional packs: Conditional Access, risky users, devices, app consents and usage reports. Each audit says exactly what it needs until then.
+- One consent request for the optional packs: Conditional Access, risky users, devices, app consents, usage reports, directory roles, groups and domains. Each audit says exactly what it needs until then.
 - Name concealment in usage reports: Microsoft hides names by default, and a Global Administrator turns it off once so per-person activity can be shown.
 - A network install option (`--host`) so a team can reach one Prism365 on an internal address, with a proper certificate.
 
